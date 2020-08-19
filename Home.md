@@ -52,4 +52,17 @@ la base de datos sera lo siguiente:
 -telefono
 -direccion
 
+### 6. entradas
+-codigo producto
+-fecha
+-cantidad
+-precio
+
+### 7. detalle-factura
+-numero factura
+-codigo producto
+-cantidad
+-precio total
+
+
 sitio web: https://fequiso.000webhostapp.com/
