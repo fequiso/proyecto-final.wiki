@@ -1,0 +1,54 @@
+Welcome to the proyecto-final wiki!
+
+*sistema de facturación *
+
+el trabajo final que realizare segun estaba pensando va a tratar de facturación
+eletrónica para artefactos electrónicos donde puedan registrarse cualquier empresa 
+y girar su factura de cualquier artefacto, se podra agregar usuarios, clientes,
+proveedores,productos(artefactos) como tambien actualizar e eliminar tambien tendra login,
+tendra menu desplegable y agregar foto de los artfeactos electrónicos.
+
+se usará lo siguiente:
+
+-html 
+-css
+-php
+-JavaScritp
+-jquery* ![](https://www.youtube.com/watch?v=jEzx5t6jkjU&t=235s)
+
+la base de datos sera los siguiente
+tablas 
+1. rol
+-idrol
+-rol
+
+2. usuario
+-codigo de usuario
+-nombre
+-correo
+-usuario
+-clave
+-rol
+
+3. cliente
+-codigo de cliente
+-nit
+-nombre
+-telefono
+-direccion
+
+4. producto
+-codigo de producto
+-descripcion
+-proveedor
+-precio
+-foto
+
+5. proveedor
+-coidgo de proveedor
+-proveedor
+-contacto
+-telefono
+-direccion
+
+sitio web: https://fequiso.000webhostapp.com/
