@@ -2,7 +2,7 @@ Welcome to the proyecto-final wiki!
 
 ###  sistema de facturación 
 
-el trabajo final que realizare va a tratar de facturación
+el trabajo que realizare va a tratar de facturación
 eletrónica para artefactos electrónicos donde puedan registrarse cualquier empresa 
 y girar su factura de cualquier artefacto, se podra agregar usuarios, clientes,
 proveedores,productos(artefactos) como tambien actualizar e eliminar tambien tendra login,
