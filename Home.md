@@ -14,7 +14,7 @@ se usará lo siguiente:
 -css
 -php
 -JavaScritp
--jquery* ![](https://www.youtube.com/watch?v=jEzx5t6jkjU&t=235s)
+-jquery
 
 la base de datos sera lo siguiente:
 
@@ -65,4 +65,6 @@ la base de datos sera lo siguiente:
 -precio total
 
 
-sitio web: https://fequiso.000webhostapp.com/
+# sitio web: https://fequiso.000webhostapp.com/
+
+# base de datos y modelo entidad relación: https://drive.google.com/file/d/1BCiMhixxTXEHFLxWDuO8qTVkK4LW-bN7/view?usp=sharing
