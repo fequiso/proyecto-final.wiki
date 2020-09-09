@@ -18,7 +18,7 @@ tendra menu desplegable y agregar foto de los artefactos electrónicos y la fact
 
 
 
-# sitio web: https://fequiso.000webhostapp.com/
-# base de datos .sql: https://drive.google.com/file/d/18UlwVdkG4iGda1UkOmH9PvC85yGeUYsB/view?usp=sharing
-# modelo entidad relación: https://drive.google.com/file/d/1nDMHo7vjZbk-NS3rkJynZywUhPDOMyRw/view?usp=sharing
-# manual de usuario: https://drive.google.com/file/d/1AqQoTLysQ3ZKzdCceVLuQeI79bqoXRcl/view?usp=sharing
+### sitio web: https://fequiso.000webhostapp.com/
+### base de datos .sql: https://drive.google.com/file/d/18UlwVdkG4iGda1UkOmH9PvC85yGeUYsB/view?usp=sharing
+### modelo entidad relación: https://drive.google.com/file/d/1nDMHo7vjZbk-NS3rkJynZywUhPDOMyRw/view?usp=sharing
+### manual de usuario: https://drive.google.com/file/d/1AqQoTLysQ3ZKzdCceVLuQeI79bqoXRcl/view?usp=sharing
